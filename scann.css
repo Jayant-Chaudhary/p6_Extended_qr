@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(
+    circle at 0% 50%,
+    rgb(255, 117, 62),
+    rgb(255, 231, 97)
+  );
+}
+.container {
+  display: flex;
+  flex-direction: column;
+
+  font-family: "Sour Gummy", Helvetica, sans-serif;
+  text-align: center;
+  background-color: white;
+  height: auto;
+  width: min(90%, 400px);
+  padding: 2rem;
+
+  border-radius: 15px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+.container .send_msg {
+  text-decoration: none;
+  color: rgb(250, 89, 15);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.5;
+  display: inline-block;
+  margin-top: 15px;
+  border: 1px dashed rgba(39, 35, 33, 0.541);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.reader {
+  overflow: hidden;
+  border-radius: 12px;
+  
+}
+.action-container {
+
+  display: none; 
+  text-align: center;
+  
+}

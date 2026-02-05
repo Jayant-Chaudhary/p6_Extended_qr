@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index_page</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- script for generating the qr code -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <!-- for designing -->
+    <div class="design">
+      <!-- the main container -->
+      <div class="container">
+        <!--initial card -->
+        <div id="initalCard" class="card active">
+          <h2>Pls write your input here</h2>
+          <form action="" id="myform">
+            <input type="file" id="txt_input" accept=".txt,.png" /><br />
+          </form>
+        </div>
+        <!-- qr generator  -->
+        <div id="card-wrapper"></div>
+      </div>
+    </div>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
