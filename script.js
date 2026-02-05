@@ -1,3 +1,4 @@
+// this is the second version of this file
 import QRCode from "https://esm.sh/qrcode";
 
 let submit_btn = document.getElementById("convert_qr");
