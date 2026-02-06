@@ -37,8 +37,9 @@ async function encoderfile(file) {
 //creating qr input
 function qrdata(input) {
   let chunkSize = 500;
-  const totalChunk = Math.ceil(input.length / chunkSize);
-  chunkSize = Math.ceil(input.length / totalChunk);
+  const totalChunks = Math.ceil(input.length / chunkSize);
+  chunkSize = Math.ceil(input.length / totalChunks);
+  console.log(chunkSize);
   for (let i = 0; i < totalChunks; i++) {
     const start = i * chunkSize;
     const end = start + chunkSize;
