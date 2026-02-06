@@ -7,17 +7,8 @@ let submit_btn = document.getElementById("convert_qr");
 let qrdat = [];
 let filetype;
 
-//form relading prevvention
-const form = document.querySelector("#myform");
-form.addEventListener("submit", function (event) {
-  event.preventDefault();
-  console.log("page prevent from reloading");
-});
-
-//button functioning
-
+//file input logic
 let fileInput = document.getElementById("txt_input");
-
 let filestring = "";
 fileInput.addEventListener("change", function (e) {
   const file = e.target.files[0];
@@ -25,51 +16,34 @@ fileInput.addEventListener("change", function (e) {
     console.log("error in the file processing");
     return;
   }
-  const reader = new FileReader();
-  if (file.type.startsWith("text/")) {
-    reader.onload = function (event) {
-      filestring = event.target.result;
-      console.log("file is successfully read");
-      filetype="txt"
-      encoder(filestring);
-
-    };
-    reader.readAsText(file);
-  }
-
-  if (file.type.startsWith("image/png")) {
-    reader.onload = function (event) {
-      const base64string = event.target.result;
-      filetype="png"
-      encoder(base64string);
-
-    };
-    reader.readAsDataURL(file);
-  }
-
-  function encoder(datastirng) {
-    const encoder = new TextEncoder();
-    let user_input = datastirng;
-    //encoding
-    const encoded_data = encoder.encode(user_input);
-    // document.getElementById("txt_input").innerHTML = "";
-    console.log(encoded_data);
-    console.log(encoded_data.length);
-    qrdata(encoded_data);
-  }
+  encoderfile(file);
 });
+
+//file encoder function
+async function encoderfile(file) {
+  const compresionfile = file
+    .stream()
+    .pipeThrough(new CompressionStream("gzip"));
+  const compressbuffer = await new Response(compresionfile).arrayBuffer();
+  const base64 = btoa(
+    new Uint8Array(compressbuffer).reduce(
+      (data, byte) => data + String.fromCharCode(byte),
+      "",
+    ),
+  );
+  qrdata(base64);
+}
 
 //creating qr input
 function qrdata(input) {
-  const chunkSize = 500;
-  const totalChunks = Math.ceil(input.length / chunkSize);
+  let chunkSize = 500;
+  const totalChunk = Math.ceil(input.length / chunkSize);
+  chunkSize = Math.ceil(input.length / totalChunk);
   for (let i = 0; i < totalChunks; i++) {
     const start = i * chunkSize;
     const end = start + chunkSize;
-    const bytechunk = input.subarray(start, end);
-    const decoder = new TextDecoder();
-    const string_decoder = decoder.decode(bytechunk);
-    const payload = `${i + 1}|${totalChunks}||${string_decoder}||Add@#1||ft:${filetype}`;
+    const bytechunk = input.slice(start, end);
+    const payload = `${i + 1}|${totalChunks}||${bytechunk}||Add@#1||ft:${filetype}`;
     qrdat.push(payload);
     console.log("payload is this ", payload);
   }
