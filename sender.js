@@ -16,6 +16,8 @@ fileInput.addEventListener("change", function (e) {
     console.log("error in the file processing");
     return;
   }
+  
+  filetype = file.type;
   encoderfile(file);
 });
 
@@ -27,7 +29,7 @@ async function encoderfile(file) {
   const compressbuffer = await new Response(compresionfile).arrayBuffer();
   const base64 = btoa(
     new Uint8Array(compressbuffer).reduce(
-      (data, byte) => data + String.fromCharCode(byte),
+      (data, byte) => data + String.fromCharCode(byte, ""),
       "",
     ),
   );
@@ -46,9 +48,9 @@ function qrdata(input) {
     const bytechunk = input.slice(start, end);
     const payload = `${i + 1}|${totalChunks}||${bytechunk}||Add@#1||ft:${filetype}`;
     qrdat.push(payload);
-    console.log("payload is this ", payload);
+    console.log("payload is prepared for " + i + "/" + totalChunks);
   }
-  console.log("this is the output " + qrdat);
+  console.log("output is generated");
   generateQR(qrdat, totalChunks);
 }
 
@@ -68,10 +70,10 @@ function generateQR(inpdata, totalChunks) {
     async function generateqrcode(qrarray) {
       const qrcont = document.getElementById(`card${index + 1}`);
       qrcont.innerHTML = `
-      <h3>Q.R Code ${index + 1}/"${totalChunks}"</h3>
+      <h3>Q.R Code ${index + 1} out of ${totalChunks} </h3>
       <label>
-      <button class="btn-prev">prev qr</button>
-      <button class="btn-nxt">next qr</button>
+      <button class="btn-prev">Prev Q.R</button>
+      <button class="btn-nxt">Next Q.R</button>
 
       </label>
 

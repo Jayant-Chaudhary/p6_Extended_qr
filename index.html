@@ -3,32 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Scanner</title>
-    <link rel="stylesheet" href="./scann.css" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css" />
   </head>
   <body>
-    <div class="container">
-      <h2>Scan the qr code</h2>
-      <div class="reader" id="reader"></div>
-        <p><div id="action-container">
-    <h3>Scan Complete</h3>
-    <button onclick="handleDownload()" style="padding: 10px 20px; font-size: 16px;">
-        Download File
-    </button>
-    </div>
-    </p>
-      </div>
+    <div class="main-page">
+        <div class="container">
+            <button id="sender">Send file</button>
+            <button id="reciver">Recive file</button>
+          </div>
 
-
-
-
-<div class="sting" id="sting">
-    </div>
-
-    <script
-      src="https://unpkg.com/html5-qrcode"
-      type="text/javascript"
-    ></script>
-    <script src="./scan.js"></script>
+        </div>
+        <div class="semi-circle"></div>
+    <script src="./index.js"></script>
   </body>
 </html>
