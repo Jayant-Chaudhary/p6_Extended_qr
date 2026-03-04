@@ -1,31 +1,3 @@
-.main-page {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
-  background-color: #00008b; /* Deep Blue background */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden; /* Important: keeps the extra width hidden */
-}
-
-.container {
-  z-index: 2; /* Buttons stay on top */
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.semi-circle {
-  position: absolute;
-  bottom: -10vh; /* Sinks it slightly into the floor for a smoother base */
-  left: -50vw; /* Centers the 200vw wide element */
-  width: 200vw; /* Double screen width to flatten the curve */
-  height: 60vh;
-  background-color: #006dff; /* Vibrant Blue */
-  z-index: 1;
-
-  /* The "Gentle Hill" Radius */
-  border-top-left-radius: 100vw;
-  border-top-right-radius: 100vw;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
