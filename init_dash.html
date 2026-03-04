@@ -1,0 +1,396 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftShare - File Sharing</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #0f172a, #1e293b);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        nav a {
+            margin-left: 25px;
+            font-size: 14px;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            opacity: 0.8;
+            margin-bottom: 50px;
+        }
+
+        .options {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 40px;
+            width: 300px;
+            border-radius: 20px;
+            transition: 0.3s;
+            backdrop-filter: blur(15px);
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 999px;
+            border: 1px solid white;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: #0f172a;
+        }
+
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            width: 250px;
+            padding: 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            opacity: 0.6;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        @media(max-width: 768px) {
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SwiftShare</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Fast & Secure File Sharing</h2>
+    <p>Share your files instantly — either over the internet or directly between nearby devices without using mobile data.</p>
+
+    <div class="options">
+        <div class="card">
+            <h3>Share Online</h3>
+            <p>Upload files securely and generate shareable links accessible anywhere in the world.</p>
+            <button class="btn" id="onlineBtn">Start Online Sharing</button>
+        </div>
+
+        <div class="card">
+            <h3>Share Offline</h3>
+            <p>Transfer files directly between devices without internet using local network technology.</p>
+            <button class="btn" id="offlineBtn">Start Offline Sharing</button>
+        </div>
+    </div>
+</div>
+
+<section id="features">
+    <h2>Why Choose SwiftShare?</h2>
+    <div class="features">
+        <div class="feature-box">
+            <h4>Secure Transfers</h4>
+            <p>End-to-end encryption keeps your files safe and private.</p>
+        </div>
+        <div class="feature-box">
+            <h4>High Speed</h4>
+            <p>Optimized file transfer for fast uploads and downloads.</p>
+        </div>
+        <div class="feature-box">
+            <h4>Simple Interface</h4>
+            <p>Clean and minimal design for effortless sharing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About SwiftShare</h2>
+    <p style="max-width:700px;margin:20px auto;opacity:0.8;">
+        SwiftShare is a modern file sharing platform designed to provide both online and offline transfer solutions in one place. Whether sending large files across the globe or quickly sharing documents nearby, SwiftShare makes it seamless and secure.
+    </p>
+</section>
+
+<footer id="contact">
+    © 2026 SwiftShare. All rights reserved.
+</footer>
+
+<script>
+    document.getElementById("onlineBtn").addEventListener("click", function() {
+        window.location.href = "index.html";
+    });
+
+    document.getElementById("offlineBtn").addEventListener("click", function() {
+        window.location.href = "qrindex.html";
+    });
+</script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftShare — Choose Your Transfer Mode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="init_dash.css">
+</head>
+<body>
+
+    <!-- Ambient background blobs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Floating Header -->
+    <header id="mainHeader">
+        <div class="logo">Swift<span>Share</span></div>
+        <nav>
+            <a href="#how">How it works</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <main class="hero">
+
+        <p class="eyebrow">
+            <span class="dot"></span>
+            Zero setup. No account needed.
+        </p>
+
+        <h1>
+            How would you like<br>
+            to <span class="gradient-text">share today?</span>
+        </h1>
+
+        <p class="sub">
+            Pick your transfer mode below — send files anywhere on the internet,
+            or beam them directly to a nearby device using a QR code.
+        </p>
+
+        <!-- Mode Cards -->
+        <div class="mode-cards">
+
+            <!-- Online -->
+            <div class="mode-card" id="onlineCard">
+                <div class="card-glow card-glow-blue"></div>
+
+                <div class="card-top">
+                    <div class="card-icon icon-blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <div class="card-badge badge-blue">Internet</div>
+                </div>
+
+                <h2>Online Share</h2>
+                <p>Upload files securely to the cloud and generate an instant shareable link. Works across the globe, any device, any network.</p>
+
+                <ul class="card-features">
+                    <li><span class="check">✓</span> Shareable link in seconds</li>
+                    <li><span class="check">✓</span> End-to-end encrypted</li>
+                    <li><span class="check">✓</span> Works from anywhere</li>
+                </ul>
+
+                <button class="card-btn btn-blue" id="onlineBtn">
+                    Start Online Sharing
+                    <span class="btn-arrow">→</span>
+                </button>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider">
+                <div class="divider-line"></div>
+                <span>or</span>
+                <div class="divider-line"></div>
+            </div>
+
+            <!-- Offline / QR -->
+            <div class="mode-card" id="offlineCard">
+                <div class="card-glow card-glow-violet"></div>
+
+                <div class="card-top">
+                    <div class="card-icon icon-violet">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1"/>
+                            <rect x="14" y="3" width="7" height="7" rx="1"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1"/>
+                            <rect x="14" y="14" width="3" height="3" rx="0.5"/>
+                            <rect x="18" y="14" width="3" height="3" rx="0.5"/>
+                            <rect x="14" y="18" width="3" height="3" rx="0.5"/>
+                            <rect x="18" y="18" width="3" height="3" rx="0.5"/>
+                        </svg>
+                    </div>
+                    <div class="card-badge badge-violet">Local · No Data</div>
+                </div>
+
+                <h2>QR Offline Share</h2>
+                <p>Transfer files directly between nearby devices over your local network. No internet, no mobile data — just scan and receive.</p>
+
+                <ul class="card-features">
+                    <li><span class="check check-violet">✓</span> Scan QR to connect</li>
+                    <li><span class="check check-violet">✓</span> Zero mobile data used</li>
+                    <li><span class="check check-violet">✓</span> Instant local transfer</li>
+                </ul>
+
+                <button class="card-btn btn-violet" id="offlineBtn">
+                    Start QR Sharing
+                    <span class="btn-arrow">→</span>
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- How it works -->
+    <section id="how" class="how-section">
+        <p class="section-label">Simple by design</p>
+        <h2 class="section-title">How it works</h2>
+
+        <div class="steps">
+            <div class="step reveal">
+                <div class="step-num">01</div>
+                <h3>Choose your mode</h3>
+                <p>Pick Online for internet transfers or QR for local device-to-device sharing.</p>
+            </div>
+            <div class="step-connector reveal"></div>
+            <div class="step reveal">
+                <div class="step-num">02</div>
+                <h3>Select your files</h3>
+                <p>Drag and drop or browse — any file type, any size supported.</p>
+            </div>
+            <div class="step-connector reveal"></div>
+            <div class="step reveal">
+                <div class="step-num">03</div>
+                <h3>Share instantly</h3>
+                <p>Send a link or show the QR code. Recipient gets the file in seconds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <div class="about-card reveal">
+            <div class="about-top-line"></div>
+            <h2>Built for everyone</h2>
+            <p>
+                SwiftShare is a modern, privacy-first file sharing platform that doesn't require
+                accounts, subscriptions, or complicated setup. Whether you're sending a contract
+                to a client across the world or sharing holiday photos with someone in the same room,
+                SwiftShare adapts to you.
+            </p>
+            <div class="about-chips">
+                <span class="chip">🔒 Encrypted</span>
+                <span class="chip">⚡ Fast</span>
+                <span class="chip">📵 Works Offline</span>
+                <span class="chip">🌍 Global Reach</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Swift<span>Share</span></div>
+        <p>© 2026 SwiftShare. All rights reserved.</p>
+    </footer>
+
+    <script src="init_dash.js"></script>
+
+</body>
+</html>
